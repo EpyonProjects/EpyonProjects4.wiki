@@ -1,0 +1,8 @@
+Additional Crafting introduces extra recipes through Gamemode 4's Custom Crafters
+
+{|
+ |-
+ | Item
+ | Ingredients
+ |-
+ |}
